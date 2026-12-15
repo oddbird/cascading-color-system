@@ -16,9 +16,9 @@
   ],
   "license": "SEE LICENSE IN LICENSE.md",
   "devDependencies": {
-    "@babel/cli": "^8.1.4",
-    "@babel/core": "^8.1.4",
-    "@babel/plugin-transform-modules-umd": "^8.1.2",
+    "@babel/cli": "^8.1.5",
+    "@babel/core": "^8.1.5",
+    "@babel/plugin-transform-modules-umd": "^8.1.5",
     "cssremedy": "^0.1.0-beta.2",
     "sass": "^1.108.2",
     "sassdoc": "^2.7.4",
