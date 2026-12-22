@@ -41,12 +41,9 @@ and it works without dependencies.
 ### Sass (full configuration)
 
 If you want to use the Sass features,
-you will need [Dart-Sass][sass] `v1.23+`
-(which may still be in Beta).
-This was partially an experiment
-in the latest Sass feature: Modules.
+you will need [Dart-Sass][sass] `v1.95+`.
 
-Import using the new module import syntax:
+Import using the module syntax:
 
 ```scss
 @use '<path-to>/cascading-color-systems/' as ccs with (
