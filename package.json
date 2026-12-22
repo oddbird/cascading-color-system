@@ -16,11 +16,11 @@
   ],
   "license": "SEE LICENSE IN LICENSE.md",
   "devDependencies": {
-    "@babel/cli": "^8.1.5",
-    "@babel/core": "^8.1.5",
+    "@babel/cli": "^8.1.8",
+    "@babel/core": "^8.1.9",
     "@babel/plugin-transform-modules-umd": "^8.1.5",
     "cssremedy": "^0.1.0-beta.2",
-    "sass": "^1.108.2",
+    "sass": "^2.3.0",
     "sassdoc": "^2.7.4",
     "sassdoc-theme-herman": "^7.0.1"
   },
@@ -42,5 +42,5 @@
     "index.js",
     "dist.js"
   ],
-  "packageManager": "yarn@4.17.0"
+  "packageManager": "yarn@4.19.0"
 }
